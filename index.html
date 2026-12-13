@@ -3,39 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Auto Posting KlipGaje</title>
+<title>Auto Posting KlipGaje — Personal TikTok Draft Uploader</title>
+<meta name="description" content="Auto Posting KlipGaje is a private personal tool that schedules the owner's own video clips and uploads them as drafts to the owner's TikTok account @clipers_gaje via Login Kit and the Content Posting API.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon-1024.png">
 <style>
-  body{font-family:Arial,Helvetica,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}
-  h1{font-size:28px}
-  h2{font-size:20px;margin-top:30px}
-  .badge{display:inline-block;background:#111;color:#fff;border-radius:999px;padding:4px 14px;font-size:14px}
+  *{box-sizing:border-box}
+  body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#1c1c22;background:#fafafa;line-height:1.65}
+  header{background:#12121a;color:#fff;padding:36px 20px;text-align:center}
+  header img{width:112px;height:112px;border-radius:24px}
+  header h1{margin:16px 0 6px;font-size:30px}
+  header p{margin:0;color:#c9c9d6}
+  .badge{display:inline-block;background:#ff2e88;color:#fff;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:bold;margin-top:14px}
+  main{max-width:800px;margin:0 auto;padding:28px 20px 10px}
+  section{background:#fff;border:1px solid #e6e6ee;border-radius:14px;padding:20px 24px;margin-bottom:18px}
+  h2{font-size:20px;margin:0 0 10px}
+  ul,ol{margin:8px 0;padding-left:22px}
   a{color:#0a66c2}
-  footer{margin-top:40px;border-top:1px solid #ddd;padding-top:16px;font-size:14px;color:#555}
+  footer{max-width:800px;margin:0 auto;padding:6px 20px 36px;font-size:14px;color:#666;text-align:center}
+  footer img{width:28px;height:28px;border-radius:7px;vertical-align:middle;margin-right:6px}
 </style>
 </head>
 <body>
-<h1>Auto Posting KlipGaje</h1>
-<p><span class="badge">Personal tool</span></p>
-
-<p>Auto Posting KlipGaje is a private, personal tool for scheduling and uploading the owner's own video clips to TikTok, using TikTok's Login Kit and Content Posting API.</p>
-
-<p>The connected TikTok account is <strong>@clipers_gaje</strong> (Clip_Gaje).</p>
-
-<h2>How it works</h2>
-<ol>
-  <li>The owner picks one of their own clips in Auto Posting and chooses a posting time.</li>
-  <li>The owner signs in with TikTok through the official Login Kit flow.</li>
-  <li>The clip is uploaded as a <strong>draft</strong> to the owner's TikTok inbox via the Content Posting API (video.upload scope), so it can be reviewed, edited, and posted manually inside TikTok.</li>
-  <li>Direct Post is not used — no video is ever published automatically.</li>
-</ol>
-
-<h2>Scope</h2>
-<p>This tool has exactly one user — its owner. It does not collect, store, or share data about any other TikTok user, and it does not publish anything on anyone else's behalf.</p>
-
+<header>
+  <img src="icon-1024.png" alt="KlipGaje logo">
+  <h1>Auto Posting KlipGaje</h1>
+  <p>A personal scheduling and draft-upload tool for the KlipGaje TikTok account</p>
+  <span class="badge">Personal tool — single owner account</span>
+</header>
+<main>
+  <section>
+    <h2>What Auto Posting KlipGaje is</h2>
+    <p>Auto Posting KlipGaje is a private, personal tool built for one user: the owner of the TikTok account <strong>@clipers_gaje</strong> (Clip_Gaje). The owner creates short gaming clips and uses this tool to queue them with captions and posting times, then upload each clip to their own TikTok account as a <strong>draft</strong> using TikTok's official Login Kit and Content Posting API.</p>
+    <p>This is not a public service. There is no sign-up, no other users, and no access to anyone else's account or content.</p>
+  </section>
+  <section>
+    <h2>How it works</h2>
+    <ol>
+      <li>The owner adds one of their own clips to the Auto Posting queue, writes the caption and hashtags, and picks a posting time.</li>
+      <li>When the time comes, the owner signs in with TikTok through the official Login Kit flow.</li>
+      <li>The clip is uploaded as a draft to the owner's TikTok inbox via the Content Posting API (<em>video.upload</em> scope).</li>
+      <li>The owner reviews the draft inside TikTok, makes any final edits, and posts it manually.</li>
+    </ol>
+    <p>Direct Post is not used. Nothing is ever published automatically, and nothing is posted without the owner reviewing it first in TikTok.</p>
+  </section>
+  <section>
+    <h2>What the tool accesses</h2>
+    <ul>
+      <li><strong>user.info.basic</strong> — to confirm the signed-in account is the owner's @clipers_gaje account.</li>
+      <li><strong>video.upload</strong> — to upload the owner's own clips as drafts to their TikTok inbox.</li>
+    </ul>
+    <p>No other data is requested, stored, or shared. See the <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
+  </section>
+  <section>
+    <h2>About KlipGaje</h2>
+    <p>KlipGaje is a small Indonesian clip channel posting funny and absurd moments from GTA VI streams. The same clips are published by the owner on TikTok (@clipers_gaje), YouTube (KlipGaje), and Facebook (KlipGaje Page). Auto Posting KlipGaje exists only to make that posting routine easier for the owner.</p>
+  </section>
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this tool: <a href="mailto:akizpubg21@gmail.com">akizpubg21@gmail.com</a></p>
+  </section>
+</main>
 <footer>
-  <a href="terms-of-service.html">Terms of Service</a> &middot;
-  <a href="privacy-policy.html">Privacy Policy</a><br>
-  Contact: akizpubg21@gmail.com
+  <p><img src="icon-1024.png" alt="">Auto Posting KlipGaje</p>
+  <p><a href="terms-of-service.html">Terms of Service</a> · <a href="privacy-policy.html">Privacy Policy</a></p>
 </footer>
 </body>
 </html>
